@@ -13,10 +13,11 @@ Uzasadnienie wyboru :
 ! Wady
 |-
 | Trello
-| -Bardzo ładna oprawa   graficzna
-- duża przejrzystość interfejsu
--wygodny i prosty sposób opisywania zadań
--posiada aplikację mobilną
+| 
+*Bardzo ładna oprawa graficzna
+*duża przejrzystość interfejsu
+*wygodny i prosty sposób opisywania zadań
+*posiada aplikację mobilną
 | wiersz 2, kolumna 2
 |}
 
