@@ -1,10 +1,10 @@
 Główne narzędzie do kontroli wersji   
 i zarządzania projektem :                 
-                    <span style="color: Green">GitHub</span> 
+                    GitHub 
 
 Narzędzia do komunikacji nieoficjalnej : 
-     <span style="color: Green">Messenger</span> ( komunikator )
-     <span style="color: Green">MSTeams</span>   ( narzędzie to telekonferencji oraz współdzielenia plików nieoficjalnych )
+            Messenger ( komunikator )
+            MSTeams   ( narzędzie to telekonferencji oraz współdzielenia plików nieoficjalnych )
 Uzasadnienie wyboru : 
 
 {| class="wikitable"
