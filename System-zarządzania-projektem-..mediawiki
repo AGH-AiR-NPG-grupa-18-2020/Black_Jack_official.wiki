@@ -1,6 +1,6 @@
-1 ) Główne narzędzie do kontroli wersji oraz 
-2 ) zarządzania projektem 
-                               GitHub
+1 ) Główne narzędzie do kontroli wersji    GitHub 
+2 ) zarządzania projektem                  GitHub 
+
 
 Narzędzia do komunikacji nieoficjalnej : 
      Messenger ( komunikator )
@@ -24,6 +24,35 @@ Uzasadnienie wyboru :
 * program można używać do wielu rzeczy jest bardzo uniwersalny co przekłada się na małe wyspecjalizowanie w prowadzeniu projektów
 * słaba możliwość komunikacji z innymi członkami zespołu
 |
-*Łatwy w użyciu
+Łatwy w użyciu
+|-
+|
+ GitHub
+|
+* świetna możliwość śledzenia postępu w zadaniach 
+* dobra możliwość opisów zadań
+* dobra możliwość kooperacji z innymi członkami zespołu poprzesz udostępnianie plików
+* aplikacja mobilna
+* system kamieni milowych
+|
+* słaba przejrzystość interfejsu
+* słaba możliwość tworzenia struktury pracy przy projekcie
+* brak polskiej wersji językowej
+|
+Trudny w nauce jednak z wielkim potencjałem 
+|-
+|
+Asana
+|
+* dobra możliwość opisu zadań
+* dobra możliwość śledzenia postępu 
+* bardzo dobra możliwość kooperacji poprzez udostępnianie plików i spotkania
+* posiada aplikację mobilną
+|
+* przeciętna przejrzystość interfejsu 
+* mało mechanik pomagających tworzenie struktur pracy przy projekcie
+* generuje spam
+|
+Wiele narzędzi pojawia się dopiero po wykupieniu wersji premium 
 |}
 
