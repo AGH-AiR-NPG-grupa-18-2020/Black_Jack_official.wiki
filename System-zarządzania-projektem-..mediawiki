@@ -8,10 +8,15 @@ Narzędzia do komunikacji nieoficjalnej
 Uzasadnienie wyboru : 
 
 {| class="wikitable"
-! wiersz 1, kolumna 1
-! wiersz 1, kolumna 2
+! Nazwa portalu
+! Zalety
+! Wady
 |-
-| wiersz 2, kolumna 1
+| Trello
+| -Bardzo ładna oprawa   graficzna
+- duża przejrzystość interfejsu
+-wygodny i prosty sposób opisywania zadań
+-posiada aplikację mobilną
 | wiersz 2, kolumna 2
 |}
 
