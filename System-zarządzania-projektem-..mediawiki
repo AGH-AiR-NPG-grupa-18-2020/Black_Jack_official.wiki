@@ -2,9 +2,9 @@
 2 ) zarządzania projektem 
                                GitHub
 
-Narzędzia do komunikacji nieoficjalnej 
-                                        Messenger ( komunikator )
-                                        MSTeams   ( narzędzie to telekonferencji oraz współdzielenia plików nieoficjalnych )
+Narzędzia do komunikacji nieoficjalnej : 
+     Messenger ( komunikator )
+     MSTeams   ( narzędzie to telekonferencji oraz współdzielenia plików nieoficjalnych )
 Uzasadnienie wyboru : 
 
 {| class="wikitable"
