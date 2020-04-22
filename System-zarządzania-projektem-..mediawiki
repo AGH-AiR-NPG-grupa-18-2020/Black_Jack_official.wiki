@@ -1,6 +1,6 @@
 Główne narzędzie do kontroli wersji   
 i zarządzania projektem :                 
-                <big>GitHub</big> 
+<big>GitHub</big> 
 
 Narzędzia do komunikacji nieoficjalnej : 
      <big>Messenger</big> ( komunikator )
