@@ -18,6 +18,12 @@ Uzasadnienie wyboru :
 *duża przejrzystość interfejsu
 *wygodny i prosty sposób opisywania zadań
 *posiada aplikację mobilną
-| wiersz 2, kolumna 2
+| 
+* brak zaawansowanych mechanik tworzenia struktur pracy
+* prymitywny sposób śledzenia postępu zadań (tylko na podstawie tabeli)
+* program można używać do wielu rzeczy jest bardzo uniwersalny co przekłada się na małe wyspecjalizowanie w prowadzeniu projektów
+* słaba możliwość komunikacji z innymi członkami zespołu
+|
+*Łatwy w użyciu
 |}
 
