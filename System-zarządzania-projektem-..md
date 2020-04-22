@@ -5,10 +5,8 @@
 Narzędzia do komunikacji nieoficjalnej : 
                                         Messenger ( komunikator )
                                         MSTeams   ( narzędzie to telekonferencji oraz współdzielenia plików nieoficjalnych )
-
-
-
 Uzasadnienie wyboru : 
+
 {| class="wikitable"
 ! wiersz 1, kolumna 1
 ! wiersz 1, kolumna 2
