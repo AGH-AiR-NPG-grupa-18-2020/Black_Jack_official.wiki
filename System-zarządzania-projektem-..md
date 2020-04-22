@@ -9,3 +9,5 @@ Narzędzia do komunikacji nieoficjalnej :
 
 
 Uzasadnienie wyboru : 
+
+
