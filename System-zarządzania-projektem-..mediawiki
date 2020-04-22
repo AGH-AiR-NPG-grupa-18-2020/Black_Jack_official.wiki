@@ -1,7 +1,6 @@
-<big>Główne narzędzie do kontroli wersji   
-i zarządzania projektem :</big>                 
+Główne narzędzie do kontroli wersji   
+i zarządzania projektem :                 
                     GitHub 
-
 Narzędzia do komunikacji nieoficjalnej : 
             Messenger ( komunikator )
             MSTeams   ( narzędzie to telekonferencji oraz współdzielenia plików nieoficjalnych )
@@ -56,3 +55,7 @@ Asana
 Wiele narzędzi pojawia się dopiero po wykupieniu wersji premium 
 |}
 
+Najważniejsze powody wybrania GitHuba : 
+* Możliwość wykorzystania jednego programu zarówno do zarządzania projektem jak i kontrolą wersji
+* Git jest najpopularniejszym programem do kontroli wersji przez co jego nauka jest konieczne
+* Mechanizm kontroli wersji
