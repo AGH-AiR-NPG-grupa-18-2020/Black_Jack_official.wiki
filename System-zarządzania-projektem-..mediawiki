@@ -1,5 +1,5 @@
-Główne narzędzie do kontroli wersji   
-i zarządzania projektem :                 
+<big>Główne narzędzie do kontroli wersji   
+i zarządzania projektem :</big>                 
                     GitHub 
 
 Narzędzia do komunikacji nieoficjalnej : 
