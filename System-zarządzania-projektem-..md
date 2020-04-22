@@ -7,7 +7,8 @@ Narzędzia do komunikacji nieoficjalnej
                                         MSTeams   ( narzędzie to telekonferencji oraz współdzielenia plików nieoficjalnych )
 
 Uzasadnienie wyboru 
- {| class="wikitable"
+
+{| class="wikitable"
 ! wiersz 1, kolumna 1
 ! wiersz 1, kolumna 2
 |-
