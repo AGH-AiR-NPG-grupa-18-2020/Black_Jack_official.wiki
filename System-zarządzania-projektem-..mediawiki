@@ -1,6 +1,6 @@
-1 ) Główne narzędzie do kontroli wersji    GitHub 
-2 ) zarządzania projektem                  GitHub 
-
+Główne narzędzie do kontroli wersji   
+i zarządzania projektem :                 
+                GitHub 
 
 Narzędzia do komunikacji nieoficjalnej : 
      Messenger ( komunikator )
