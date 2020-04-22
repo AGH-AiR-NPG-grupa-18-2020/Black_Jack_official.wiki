@@ -14,10 +14,4 @@ Uzasadnienie wyboru :
 | wiersz 2, kolumna 1
 | wiersz 2, kolumna 2
 |}
-{| class="wikitable"
-| style="background-color:PowderBlue" | kolor szaroniebieski
-| style="background-color:Khaki" | kolor khaki
-| style="color:DarkKhaki" | ciemny kolor khaki (tekstu)
-| style="color:#00f" | niebieski podany szesnastkowo
-|}
 
