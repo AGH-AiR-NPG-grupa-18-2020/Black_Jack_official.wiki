@@ -20,7 +20,7 @@
 
 #### 1. Talia Gry
 
-# Funkcje:
+# Funkcjonalności :
 
 ## Interfejs:
 
@@ -40,7 +40,7 @@
 
 ##### · Dodawanie Graczy
 
-#####· Kolejka graczy
+##### · Kolejka graczy
 
 #### - Kontynuuj rozgrywkę
 
@@ -64,7 +64,7 @@
 
 ##### · Wyjątek as zapytaj gracza o wartość
 
-####- AI krupiera
+####-  AI krupiera
 
 ##### · Czy dobiera czy nie? (na podstawie algorytmu z wikipedii)
 
@@ -174,11 +174,11 @@
 
 #### 1. Sumowanie pkt.
 
-####2. Dobieranie karty
+#### 2. Dobieranie karty
 
 (Gracz i krupier dziedziczą po postaci)
 
-## Gracz:
+## Gracz (dziedziczy po Postaci):
 
 ### Pola:
 
@@ -190,7 +190,7 @@
 
 #### 1. Metody dopowiadające zasadą z gry (6) Trochę dla mnie niejasne (Maciej Kucharski)
 
-## Krupier:
+## Krupier (dziedziczy po Postaci):
 
 ### Pola:
 
