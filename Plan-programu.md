@@ -8,7 +8,7 @@
 
 #### 2. Oprawa graficzna
 
-####3. Zapisy stanów gier
+#### 3. Zapisy stanów gier
 
 #### 4. Zapisy statystyk
 
