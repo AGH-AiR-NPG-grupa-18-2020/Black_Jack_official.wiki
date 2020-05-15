@@ -1,6 +1,6 @@
 # Na spotkaniu:
 
-Podzieliliśmy się na podgrupy odpowiedzialne za tworzenie:
+### Podzieliliśmy się na podgrupy odpowiedzialne za tworzenie:
 
 · Grafiki – Maciej Kucharski i Piotr Hudaszek
 
@@ -10,7 +10,7 @@ Podzieliliśmy się na podgrupy odpowiedzialne za tworzenie:
 
 · Funkcjonalności zapisu stanu gry – Karol Pierzchała
 
-Ustaliliśmy pewne konewncje dotyczące pisania kodu tj.
+### Ustaliliśmy pewne konewncje dotyczące pisania kodu tj.
 
 · Postanowiliśmy używać nazw z języka angielskiego
 
@@ -18,4 +18,4 @@ Ustaliliśmy pewne konewncje dotyczące pisania kodu tj.
 
 ('five', 5, 'Diamond') -> ('5', 5, 'Diamond')
 
-Dodatkowo postanowiliśmy, że konieczna ponowne rozłożenie w czasie niektórych etapów pracy nad projektem.
+##### Dodatkowo postanowiliśmy, że konieczna ponowne rozłożenie w czasie niektórych etapów pracy nad projektem.
