@@ -64,7 +64,7 @@
 
 ##### · Wyjątek as zapytaj gracza o wartość
 
-####-  AI krupiera
+#### · AI krupiera
 
 ##### · Czy dobiera czy nie? (na podstawie algorytmu z wikipedii)
 
@@ -194,26 +194,26 @@
 
 ### Pola:
 
-brak
+#####brak
 
 ### Metody:
 
-#### 1. Czy dobiera czy nie? (według algorytmu z Wiki)
+##### 1. Czy dobiera czy nie? (według algorytmu z Wiki)
 
-#### 2. AI dla asa: (a = 21 - 11 – war || b = 21 - 1 – war || Porównać a z b, mniejsze wygrywa)
+##### 2. AI dla asa: (a = 21 - 11 – war || b = 21 - 1 – war || Porównać a z b, mniejsze wygrywa)
 
 ## Stan_Gry:
 
 ### Pola:
 
-#### 1. Rodzaj rozrywki
+##### 1. Rodzaj rozrywki
 
-#### 2. Stan talii
+##### 2. Stan talii
 
-#### 3. Klasa Krupier
+##### 3. Klasa Krupier
 
-#### 4. Klasa gracz/y
+##### 4. Klasa gracz/y
 
 ### Metody:
 
-Brak
+##### Brak
